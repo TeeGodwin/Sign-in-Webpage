@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link rel="stylesheet" href="login.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="welcome-section">
+      </div>
+
+      <div class="form-section">
+        <div class="form-wrapper">
+          <!-- Login Form -->
+          <div class="form-container active" id="loginForm">
+            <h2 class="form-title">Login</h2>
+            <p class="form-subtitle">
+              Welcome back! Please login to your account.
+            </p>
+
+            <form>
+              <div class="form-group">
+                <label for="login-email">User Name</label>
+                <input
+                  type="email"
+                  id="login-email"
+                  placeholder="username@gmail.com"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="login-password">Password</label>
+                <input
+                  type="password"
+                  id="login-password"
+                  placeholder="••••••••"
+                  required
+                />
+              </div>
+
+              <div class="checkbox-group">
+                <div class="checkbox-wrapper">
+                  <input type="checkbox" id="remember" />
+                  <label for="remember" class="checkbox-label"
+                    >Remember Me</label
+                  >
+                </div>
+                <a href="#" class="forgot-password">Forgot Password?</a>
+              </div>
+
+              <button type="submit" class="btn">Login</button>
+            </form>
+
+            <div class="form-footer">
+              New User? <a href="#" onclick="toggleForms(event)">Signup</a>
+            </div>
+          </div>
+
+          <!-- Registration Form -->
+          <div class="form-container" id="signupForm">
+            <h2 class="form-title">Sign Up</h2>
+            <p class="form-subtitle">Create your account to get started.</p>
+
+            <form>
+              <div class="name-group">
+                <div class="form-group">
+                  <label for="first-name">First Name</label>
+                  <input
+                    type="text"
+                    id="first-name"
+                    placeholder="John"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="last-name">Last Name</label>
+                  <input
+                    type="text"
+                    id="last-name"
+                    placeholder="Doe"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="signup-email">Email Address</label>
+                <input
+                  type="email"
+                  id="signup-email"
+                  placeholder="username@gmail.com"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="signup-password">Password</label>
+                <input
+                  type="password"
+                  id="signup-password"
+                  placeholder="••••••••"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="confirm-password">Confirm Password</label>
+                <input
+                  type="password"
+                  id="confirm-password"
+                  placeholder="••••••••"
+                  required
+                />
+              </div>
+
+              <div class="checkbox-wrapper" style="margin-bottom: 20px">
+                <input type="checkbox" id="terms" required />
+                <label for="terms" class="checkbox-label"
+                  >I agree to the Terms & Conditions</label
+                >
+              </div>
+
+              <button type="submit" class="btn">Sign Up</button>
+            </form>
+
+            <div class="form-footer">
+              Already have an account?
+              <a href="#" onclick="toggleForms(event)">Login</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function toggleForms(e) {
+        e.preventDefault();
+        const loginForm = document.getElementById("loginForm");
+        const signupForm = document.getElementById("signupForm");
+
+        loginForm.classList.toggle("active");
+        signupForm.classList.toggle("active");
+      }
+    </script>
+  </body>
+</html>
